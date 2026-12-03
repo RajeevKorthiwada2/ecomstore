@@ -17,3 +17,10 @@ frontend/dist/
 # Environment/secrets
 .env
 *.env.local
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+
